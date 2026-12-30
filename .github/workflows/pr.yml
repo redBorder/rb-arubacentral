@@ -8,6 +8,9 @@ on:
       - edited
       - reopened
 
+permissions:
+  contents: read
+
 jobs:
   validate-pr-format:
     name: Title and description
